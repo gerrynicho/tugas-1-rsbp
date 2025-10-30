@@ -1,0 +1,329 @@
+<?xml version="1.0"?>
+
+
+<!DOCTYPE Ontology [
+    <!ENTITY xsd "http://www.w3.org/2001/XMLSchema#" >
+    <!ENTITY xml "http://www.w3.org/XML/1998/namespace" >
+    <!ENTITY rdfs "http://www.w3.org/2000/01/rdf-schema#" >
+    <!ENTITY rdf "http://www.w3.org/1999/02/22-rdf-syntax-ns#" >
+]>
+
+
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/gerryonly/ontologies/2025/9/untitled-ontology-6"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     ontologyIRI="http://www.semanticweb.org/gerryonly/ontologies/2025/9/untitled-ontology-6">
+    <Prefix name="" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Chef"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Employee"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Food"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Kitchen"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Room"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Salad"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Steak"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Table"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Waiter"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#cooks"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#movesTo"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#serves"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Price"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#Wage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#employee_id"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isAccessable"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isOccupied"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isVegetarian"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#isWorking"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Chef_A"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Chef_B"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cutting_Station"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Fries"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Grill_Station"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Lettuce"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Meat"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Table_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Table_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Tomatoes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Waiter_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Waiter_2"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Chef"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Kitchen"/>
+        <Class IRI="#Room"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Salad"/>
+        <Class IRI="#Food"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Steak"/>
+        <Class IRI="#Food"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Table"/>
+        <Class IRI="#Room"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Waiter"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Chef"/>
+        <Class IRI="#Waiter"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Kitchen"/>
+        <Class IRI="#Table"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Salad"/>
+        <Class IRI="#Steak"/>
+    </DisjointClasses>
+    <DisjointUnion>
+        <Class IRI="#Employee"/>
+        <Class IRI="#Chef"/>
+        <Class IRI="#Waiter"/>
+    </DisjointUnion>
+    <DisjointUnion>
+        <Class IRI="#Food"/>
+        <Class IRI="#Salad"/>
+        <Class IRI="#Steak"/>
+    </DisjointUnion>
+    <DisjointUnion>
+        <Class IRI="#Room"/>
+        <Class IRI="#Kitchen"/>
+        <Class IRI="#Table"/>
+    </DisjointUnion>
+    <ClassAssertion>
+        <Class IRI="#Chef"/>
+        <NamedIndividual IRI="#Chef_A"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Chef"/>
+        <NamedIndividual IRI="#Chef_B"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Kitchen"/>
+        <NamedIndividual IRI="#Cutting_Station"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Steak"/>
+        <NamedIndividual IRI="#Fries"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Kitchen"/>
+        <NamedIndividual IRI="#Grill_Station"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Salad"/>
+        <NamedIndividual IRI="#Lettuce"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Steak"/>
+        <NamedIndividual IRI="#Meat"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Table"/>
+        <NamedIndividual IRI="#Table_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Table"/>
+        <NamedIndividual IRI="#Table_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Salad"/>
+        <NamedIndividual IRI="#Tomatoes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Waiter"/>
+        <NamedIndividual IRI="#Waiter_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Waiter"/>
+        <NamedIndividual IRI="#Waiter_2"/>
+    </ClassAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#cooks"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#movesTo"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#serves"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#cooks"/>
+        <Class IRI="#Chef"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#movesTo"/>
+        <Class IRI="#Waiter"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#serves"/>
+        <Class IRI="#Waiter"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#cooks"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#movesTo"/>
+        <Class IRI="#Kitchen"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#movesTo"/>
+        <Class IRI="#Table"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#serves"/>
+        <Class IRI="#Food"/>
+    </ObjectPropertyRange>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#Price"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#Wage"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <SubDataPropertyOf>
+        <DataProperty IRI="#employee_id"/>
+        <DataProperty abbreviatedIRI="owl:topDataProperty"/>
+    </SubDataPropertyOf>
+    <DataPropertyDomain>
+        <DataProperty IRI="#Price"/>
+        <Class IRI="#Food"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#Wage"/>
+        <Class IRI="#Employee"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#employee_id"/>
+        <Class IRI="#Employee"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isAccessable"/>
+        <Class IRI="#Room"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isOccupied"/>
+        <Class IRI="#Table"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isVegetarian"/>
+        <Class IRI="#Food"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#isWorking"/>
+        <Class IRI="#Employee"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#Price"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#Wage"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#employee_id"/>
+        <Datatype abbreviatedIRI="xsd:unsignedInt"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isAccessable"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isOccupied"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isVegetarian"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#isWorking"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 3.4.2) http://owlapi.sourceforge.net -->
+
